@@ -112,3 +112,5 @@ This project is designed to be run sequentially. Please execute the notebooks in
 *   **▶️ How to Run:** Open `notebooks/04_Results_and_Visualization.ipynb`. Run the cells sequentially. Each plotting block has its own aesthetic knobs that can be tweaked to perfect the final figures for the manuscript.
 
 ---
+
+License: the code in this repository is released under the MIT License (see LICENSE). Internet2 data, and files made from it, are not covered.
